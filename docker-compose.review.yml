@@ -1,4 +1,4 @@
-# Hostinger Docker Manager project: r12-lab (REVIEW version: open to anyone
+# Hostinger Docker Manager project: 12r-lab (REVIEW version: open to anyone
 # with the address, but hidden from search engines)
 # No environment variables are needed.
 # At launch, delete the project and recreate it from docker-compose.yml.
@@ -8,9 +8,9 @@ services:
     restart: always
     labels:
       traefik.enable: "true"
-      traefik.http.routers.r12-lab.rule: Host(`lab.12ronnies.com`)
-      traefik.http.routers.r12-lab.entrypoints: websecure
-      traefik.http.routers.r12-lab.tls.certresolver: letsencrypt
-      traefik.http.routers.r12-lab.middlewares: r12-lab-noindex
-      traefik.http.middlewares.r12-lab-noindex.headers.customresponseheaders.X-Robots-Tag: "noindex, nofollow"
-      traefik.http.services.r12-lab.loadbalancer.server.port: "80"
+      traefik.http.routers.12r-lab.rule: Host(`lab.12ronnies.com`)
+      traefik.http.routers.12r-lab.entrypoints: websecure
+      traefik.http.routers.12r-lab.tls.certresolver: letsencrypt
+      traefik.http.routers.12r-lab.middlewares: 12r-lab-noindex
+      traefik.http.middlewares.12r-lab-noindex.headers.customresponseheaders.X-Robots-Tag: "noindex, nofollow"
+      traefik.http.services.12r-lab.loadbalancer.server.port: "80"
