@@ -1,0 +1,12 @@
+# Hostinger Docker Manager project: r12-lab (LIVE version: public, indexable)
+# Same pattern as the firstcontact-book project.
+services:
+  web:
+    build: https://github.com/simonkrystman/12ronnies-lab.git#main
+    restart: always
+    labels:
+      traefik.enable: "true"
+      traefik.http.routers.r12-lab.rule: Host(`lab.12ronnies.com`)
+      traefik.http.routers.r12-lab.entrypoints: websecure
+      traefik.http.routers.r12-lab.tls.certresolver: letsencrypt
+      traefik.http.services.r12-lab.loadbalancer.server.port: "80"
